@@ -1,0 +1,57 @@
+.Moviecarddetail{
+    border: 1px solid black;
+    width: 200px;
+    height: 380px;
+    border-radius: 5px;
+    background-color:beige ;
+    display: inline-block;
+    padding:10px;
+    margin: 10px;
+}
+.Moviecarddetail img{
+    width: 200px;
+    height: 250px;
+
+}
+.Moviecarddetail p{
+    line-height: 5px;
+    display: block;
+    padding-left: 15px;
+}
+.download{
+  background-color: var(--insta-red);
+  color: red;
+  border-radius: 5px;
+  padding: 4px 10px;
+  font-weight: bold;
+  margin-left: 50px; 
+}
+
+
+
+body {
+  background: linear-gradient(120deg, #1e1e2f, #2b5876, #4e4376);
+  padding: 0;
+  margin: 0;
+  min-height: 100vh;
+  font-family: sans-serif;
+  color: #1e1e2f;
+  
+}
+.Navbar ul{
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+}
+.Navbar li{
+    margin-left: 60px;
+    list-style: none;
+    border-radius: 60px;
+    font-weight: 500;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+

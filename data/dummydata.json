@@ -1,0 +1,144 @@
+{
+  "Movies": [
+    {
+      "id": 1,
+      "img": "http://localhost:3000/assets/img1.jpg",
+      "name": "Maveeran",
+      "heroname": "Sivakarthikeyan",
+      "director": "Madona Aswin"
+    },
+    {
+      "id": 2,
+      "img": "http://localhost:3000/assets/img2.jpg",
+      "name": "Three",
+      "heroname": "Dhanush",
+      "director": "Madona Aswin"
+    },
+    {
+      "id": 3,
+      "img": "http://localhost:3000/assets/img3.jpg",
+      "name": "Asuran",
+      "heroname": "Dhanush",
+      "director": "Vetrimaaran"
+    },
+    {
+      "id": 4,
+      "img": "http://localhost:3000/assets/img2.jpg",
+      "name": "Ghilli",
+      "heroname": "Vijay",
+      "director": "Dharani"
+    },
+    {
+      "id": 5,
+      "img": "http://localhost:3000/assets/img1.jpg",
+      "name": "Theri",
+      "heroname": "Vijay",
+      "director": "Atlee"
+    },
+    {
+      "id": 6,
+      "img": "http://localhost:3000/assets/img2.jpg",
+      "name": "Bigil",
+      "heroname": "Vijay",
+      "director": "Atlee"
+    },
+    {
+      "id": 7,
+      "img": "http://localhost:3000/assets/img1.jpg",
+      "name": "Doctor",
+      "heroname": "Sivakarthikeyan",
+      "director": "Nelson"
+    },
+    {
+      "id": 8,
+      "img": "http://localhost:3000/assets/img2.jpg",
+      "name": "Master",
+      "heroname": "Vijay",
+      "director": "Lokesh "
+    },
+    {
+      "id": 9,
+      "img": "http://localhost:3000/assets/img1.jpg",
+      "name": "Vikram",
+      "heroname": "Kamal Haasan",
+      "director": "Lokesh"
+    },
+    {
+      "id": 10,
+      "img": "http://localhost:3000/assets/img1.jpg",
+      "name": "Kaithi",
+      "heroname": "Karthi",
+      "director": "Lokesh"
+    },
+    {
+      "id": 11,
+      "img": "http://localhost:3000/assets/img3.jpg",
+      "name": "Don",
+      "heroname": "Sivakarthikeyan",
+      "director": "Cibi Chakravarthi"
+    },
+    {
+      "id": 12,
+      "img": "http://localhost:3000/assets/img2.jpg",
+      "name": "VIP",
+      "heroname": "Dhanush",
+      "director": "Velraj"
+    },
+    {
+      "id": 13,
+      "img": "http://localhost:3000/assets/img3.jpg",
+      "name": "Maari",
+      "heroname": "Dhanush",
+      "director": "Balaji Mohan"
+    },
+    {
+      "id": 14,
+      "img": "http://localhost:3000/assets/img1.jpg",
+      "name": "Beast",
+      "heroname": "Vijay",
+      "director": "Nelson"
+    },
+    {
+      "id": 15,
+      "img": "http://localhost:3000/assets/img2.jpg",
+      "name": "Thunivu",
+      "heroname": "Ajith",
+      "director": "H. Vinoth"
+    },
+    {
+      "id": 16,
+      "img": "http://localhost:3000/assets/img3.jpg",
+      "name": "Valimai",
+      "heroname": "Ajith",
+      "director": "H. Vinoth"
+    },
+    {
+      "id": 17,
+      "img": "http://localhost:3000/assets/img2.jpg",
+      "name": "Ponniyin Selvan I",
+      "heroname": "Vikram",
+      "director": "Mani Ratnam"
+    },
+    {
+      "id": 18,
+      "img": "http://localhost:3000/assets/img1.jpg",
+      "name": "Ponniyin Selvan II",
+      "heroname": "Vikram",
+      "director": "Mani Ratnam"
+    },
+    {
+      "id": 19,
+      "img": "http://localhost:3000/assets/img2.jpg",
+      "name": "Jailer",
+      "heroname": "Rajinikanth",
+      "director": "Nelson"
+    },
+    {
+      "id": 20,
+      "img": "http://localhost:3000/assets/img3.jpg",
+      "name": "Annaatthe",
+      "heroname": "Rajinikanth",
+      "director": "Siva"
+    }
+  ]
+}
